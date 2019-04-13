@@ -1,6 +1,6 @@
 FOREIGN KEY adalah kunci yang digunakan untuk menghubungkan 2 tabel <br>
 Capture 1
-![capture 1](https://pbs.twimg.com/media/D4BPRDnU4AEZRL_.png) <br>
+![capture 1](https://pbs.twimg.com/media/D4BVPpxU8AASHnN.png) <br>
 Capture 2
 ![capture 2](https://twitter.com/fecigin/status/1116980016791711744) <br>
 Capture 3
